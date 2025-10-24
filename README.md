@@ -13,7 +13,7 @@
 ### 🚀 About Me / Sobre mí
 
 💡 Apasionado por crear experiencias digitales que combinan diseño, rendimiento y funcionalidad.  
-🎯 Me gusta optimizar interfaces, aprender constantemente y compartir conocimiento en comunidades tech.  
+🎯 Me gusta optimizar interfaces, aprender constantemente y compartir conocimiento en comunidades.  
 🌍 Panamanian developer passionate about seamless, impactful, and modern user experiences.  
 
 ---
@@ -37,10 +37,10 @@
 
 ### 🔥 What I'm Up To / Lo que hago
 
-- 💼 Trabajando como **Front-End Developer** en **Yappy**
-- 🌱 Explorando nuevas formas de optimizar apps móviles híbridas
-- 🧩 Aprendiendo sobre **UX**, **Clean Architecture** y **testing automation**
-- 🧑‍🤝‍🧑 Colaborando con comunidades de desarrollo en Panamá
+- 💼 Trabajando como **Front-End Developer** en **Yappy**.
+- 🌱 Explorando nuevas formas de optimizar apps móviles híbridas.
+- 🧩 Aprendiendo sobre **Backend**, **Clean Architecture** y **Testing Automation**.
+- 🧑‍🤝‍🧑 Colaborando con comunidades de desarrollo en Panamá.
 
 ---
 

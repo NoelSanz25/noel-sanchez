@@ -44,14 +44,11 @@
 
 ---
 
-### 📊 GitHub Stats
+### 🎧 Fuera del Código / Outside the Code
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=noelsanchez&show_icons=true&theme=radical" alt="GitHub Stats" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=noelsanchez&theme=radical&hide_border=true" />
-</p>
+- ☕ Amante del buen café y las conversaciones tecnológicas.  
+- 🎮 A veces juego para relajar la mente.
+- 🌎 Me encanta participar en comunidades y eventos de tecnología.
 
 ---
 
